@@ -1,21 +1,21 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Dhruv Arya: Full Stack Developer · MERN · React · Node.js. Cinematic title card: a black hole whose accretion disk is drawn from 152 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Dhruv Arya: Full Stack Developer · MERN · React · Node.js. Cinematic title card: a black hole whose accretion disk is drawn from 154 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Dhruv Arya</b> · Full Stack Developer · MERN · React · Node.js</p>
 <p align="center"><a href="https://aryajiiportfolio.vercel.app/"><img src="./assets/links/website.svg" alt="aryajiiportfolio.vercel.app" height="28"></a></p>
 
-> **Mission brief.** B.Sc. (Hons) Mathematics, University of Delhi. Full Stack Developer Intern at Be Medic Academy. Built **MathVault** ([xuzu.in](https://xuzu.in)). Open to full-time developer roles.
+> **Mission brief.** I build the whole stack: React interfaces, Node.js APIs and MongoDB behind them. Shipped so far: an AI voice agent that makes real phone calls (**CallIQ**), a gym website with its own admin dashboard, a SaaS that watches web pages and emails you when a matching update appears, and a study platform for Delhi University maths students (**MathVault**, [xuzu.in](https://xuzu.in)). A B.Sc. (Hons) Mathematics degree gives me a logic-first way of debugging everything. Open to full-time developer roles.
 
 #### Telemetry
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon II: 2 years on GitHub, 152 contributions in the last 12 months, 57 active days, longest streak 6 days, 0 stars, 1 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon II: 2 years on GitHub, 154 contributions in the last 12 months, 58 active days, longest streak 6 days, 0 stars, 1 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -33,30 +33,51 @@
 
 #### Tech stack
 
-<img src="./assets/skills.svg" alt="Tech stack. Languages: JavaScript, Python, C++. Frontend: HTML, CSS, React.js, Tailwind CSS. Backend and DB: Node.js, Express, REST APIs, MongoDB. Tools: Git, GitHub, Vercel, Docker, CI/CD." width="100%">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <img alt="Tech stack. Languages: JavaScript, Python, C++. Frontend: HTML, CSS, React.js, Tailwind CSS. Backend and DB: Node.js, Express, REST APIs, MongoDB. Tools: Git, GitHub, Vercel, Docker, CI/CD." src="./assets/skills-light.svg" width="100%">
+</picture>
+</p>
 
 #### Featured projects
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://aibuisness-murex.vercel.app/"><img src="./assets/project-01.svg" alt="01 CallIQ, AI calling platform. React, Node.js, MongoDB, Redux Toolkit, Vapi AI. Live demo." width="100%"></a></td>
-    <td width="50%"><a href="https://ar-fitness-one.vercel.app/"><img src="./assets/project-02.svg" alt="02 AR Fitness, gym and personal training website. Next.js, Tailwind CSS, MongoDB. Live demo." width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://notify-chi-five.vercel.app/"><img src="./assets/project-03.svg" alt="03 Notify, web monitoring SaaS. React, Tailwind CSS, FastAPI. Live demo." width="100%"></a></td>
-    <td width="50%"><a href="https://xuzu.in/"><img src="./assets/project-04.svg" alt="04 MathVault, study platform for DU B.Sc Maths Honors. React, Tailwind CSS. Live demo." width="100%"></a></td>
-  </tr>
-</table>
-
+<p align="center">
+<a href="https://aibuisness-murex.vercel.app/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-01-dark.svg">
+  <img alt="01 CallIQ, AI calling platform. React, Node.js, MongoDB, Redux Toolkit, Vapi AI. Live demo." src="./assets/project-01-light.svg" width="100%">
+</picture></a>
+</p>
+<p align="center">
+<a href="https://ar-fitness-one.vercel.app/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-02-dark.svg">
+  <img alt="02 AR Fitness, gym and personal training website. Next.js, Tailwind CSS, MongoDB, Framer Motion. Live demo." src="./assets/project-02-light.svg" width="100%">
+</picture></a>
+</p>
+<p align="center">
+<a href="https://notify-chi-five.vercel.app/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-03-dark.svg">
+  <img alt="03 Notify, web monitoring SaaS. React, Tailwind CSS, FastAPI, email alerts. Live demo." src="./assets/project-03-light.svg" width="100%">
+</picture></a>
+</p>
+<p align="center">
+<a href="https://xuzu.in/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-04-dark.svg">
+  <img alt="04 MathVault, study platform for DU B.Sc Maths Honors. React, Tailwind CSS, Framer Motion, Vite. Live demo." src="./assets/project-04-light.svg" width="100%">
+</picture></a>
+</p>
 <sub>Source: <a href="https://github.com/aryajidhruv/aibuisness">aibuisness</a> · <a href="https://github.com/aryajidhruv/ar-fitness">ar-fitness</a> · <a href="https://github.com/aryajidhruv/notify">notify</a> · <a href="https://github.com/aryajidhruv/maths">maths</a></sub>
 
 #### Experience
 
-**Full Stack Developer Intern, Be Medic Academy** · *August 2026 – November 2026*
+**Be Medic Academy** · Full Stack Developer Intern · *August 2026 – November 2026*
 
-- Built modular full-stack features with the **MERN stack** (MongoDB, Express, React.js, Node.js) and **Tailwind CSS**, decoupling frontend components from backend REST APIs to speed up feature delivery by **40%**.
-- Managed application state with **Redux Toolkit**, avoiding redundant network calls and unnecessary re-renders.
-- Integrated **REST APIs** with **MongoDB** using schema validation and request deduplication, reducing client-server runtime errors.
+Four months inside a MERN codebase, shipping features **40% faster**:
+
+- Split React components from the Node/Express REST APIs behind them, so frontend and backend could move independently (MongoDB, Express, React.js, Node.js, **Tailwind CSS**).
+- Tamed application state with **Redux Toolkit**: no redundant network calls, no needless re-renders, a UI that feels instant.
+- Hardened the API-to-**MongoDB** path with schema validation and request deduplication to cut client-server runtime errors.
+- Kept the frontend, API and database layers cleanly separated, so the codebase stays easy to extend.
 
 #### Contact
 
